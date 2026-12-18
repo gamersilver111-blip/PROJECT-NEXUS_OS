@@ -1,10 +1,17 @@
-# 🖥️ NEXUS OS — HARDWARE EDITION
+por favor leia ate o final 
+
+
+# 🖥️ NEXUS OS — HARDWARE EDITION (1.1 beta)
 
 **Uma experiência de terminal interativa desenvolvida com Batch (.BAT) e PowerShell.**
 
-O NEXUS OS é um projeto independente criado por **Thalles**, inspirado na interface e nas funcionalidades de sistemas operacionais.
+O NEXUS OS é um projeto independente brasileiro, desenvolvido individualmente por **Thalles**, com o auxílio do ChatGPT durante o planejamento, programação, desenvolvimento e revisão do projeto.
+
+Criado diretamente no Bloco de Notas do Windows, o NEXUS OS é inspirado na interface e nas funcionalidades de sistemas operacionais.
 
 O projeto reúne ferramentas de consulta de hardware, monitoramento de recursos, animações, jogos e Easter Eggs em uma interface de terminal personalizada.
+
+**🇧🇷 Desenvolvido no Brasil!**
 
 ---
 
@@ -25,6 +32,12 @@ O projeto reúne ferramentas de consulta de hardware, monitoramento de recursos,
 O NEXUS OS também possui códigos secretos que desbloqueiam módulos especiais e experiências escondidas.
 
 Explore o programa para descobrir os Easter Eggs!
+
+(codigos vazados atuais): 
+
+- ronaldo67
+- shereX_funk
+
 
 ---
 
@@ -69,24 +82,30 @@ Recomendamos examinar os arquivos `.BAT` e `.PS1` antes de executá-los. O compo
 - Windows Management Instrumentation (WMI/CIM)
 - Bloco de Notas do Windows
 
-O projeto foi desenvolvido diretamente no Bloco de Notas, com pequenas ajudas do ChatGPT durante a programação.
+O projeto foi desenvolvido diretamente no Bloco de Notas, com assistência do ChatGPT durante o processo de criação.
 
 ---
 
-## 👨‍💻 Desenvolvedor
+## 🇧🇷 Sobre o desenvolvimento
 
-**Thalles**
+O NEXUS OS é um projeto solo brasileiro.
 
-Projeto independente criado para aprendizado, experimentação e desenvolvimento de funcionalidades em Batch e PowerShell.
+- **Criador e desenvolvedor:** Thalles.
+- **Assistente de desenvolvimento:** ChatGPT.
+- **País de origem:** Brasil 🇧🇷.
+- **Tipo de projeto:** independente.
+
+Toda a criação, organização e evolução do projeto são conduzidas individualmente por Thalles, utilizando o ChatGPT como ferramenta de apoio.
 
 ---
 
 ## 💬 Feedback e sugestões
-
-Esta página é dedicada à apresentação e evolução do NEXUS OS.
 
 Sugestões, ideias para futuras atualizações e relatos de bugs são bem-vindos!
 
 **Obrigado por conhecer o NEXUS OS!**
 
 *Explore. Monitor. Play. Discover.* 🚀
+
+
+nota do criador: se o projeto der certo e ter o minimo de testadores do meu programa (10 no minimo) , eu atualizo o .ZIP e coloco a versão 1.2 BETA, obrigado por ler

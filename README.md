@@ -1,3 +1,5 @@
+![NEXUS OS 1.2 — NATAL UPDATE](Nexus%20OS%201.2_%20Natal%20Tech%20no%20Brasil.png)
+
 # 🖥️ NEXUS OS — EDIÇÃO DE HARDWARE (1.2 NATAL UPDATE)
 
 **Uma experiência de terminal interativo desenvolvida com Batch (.BAT) e PowerShell.**

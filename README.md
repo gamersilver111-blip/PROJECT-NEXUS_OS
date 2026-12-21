@@ -1,43 +1,58 @@
-por favor leia ate o final 
+# 🖥️ NEXUS OS — EDIÇÃO DE HARDWARE (1.2 NATAL UPDATE)
 
+**Uma experiência de terminal interativo desenvolvida com Batch (.BAT) e PowerShell.**
 
-# 🖥️ NEXUS OS — HARDWARE EDITION (1.1 beta)
-
-**Uma experiência de terminal interativa desenvolvida com Batch (.BAT) e PowerShell.**
-
-O NEXUS OS é um projeto independente brasileiro, desenvolvido individualmente por **Thalles**, com o auxílio do ChatGPT durante o planejamento, programação, desenvolvimento e revisão do projeto.
+O NEXUS OS é um projeto independente brasileiro, desenvolvido individualmente por **Thalles**, com o auxílio do ChatGPT durante o planejamento, a programação, o desenvolvimento e a revisão do projeto.
 
 Criado diretamente no Bloco de Notas do Windows, o NEXUS OS é inspirado na interface e nas funcionalidades de sistemas operacionais.
 
 O projeto reúne ferramentas de consulta de hardware, monitoramento de recursos, animações, jogos e Easter Eggs em uma interface de terminal personalizada.
 
-**🇧🇷 Desenvolvido no Brasil!**
+🎄 **Atualização especial de Natal!**
+
+🇧🇷 **Desenvolvido no Brasil!**
 
 ---
 
 ## ✨ Funcionalidades
 
-| Módulo | Descrição |
+| **Módulo** | **Descrição** |
 |---|---|
-| SYSTEM STATUS | Exibe informações sobre o computador e seus componentes. |
-| LIVE MONITOR | Monitora memória RAM e armazenamento. |
-| ERROR DETECTOR | Verifica a disponibilidade dos componentes necessários. |
-| UPDATE HISTORY | Apresenta o histórico de atualizações. |
-| SECRET ARCHIVE | Área de códigos secretos e Easter Eggs. |
-| MINI GAMES | Inclui o jogo Snake. |
-| BOOT ANIMATION | Inicialização personalizada com efeitos visuais. |
+| STATUS DO SISTEMA | Exibe informações sobre o computador e seus componentes. |
+| MONITOR AO VIVO | Monitora recursos do computador, incluindo RAM, armazenamento e CPU. |
+| DETECTOR DE ERROS | Verifica a disponibilidade dos componentes necessários. |
+| HISTÓRICO DE ATUALIZAÇÕES | Apresenta o histórico de atualizações do projeto. |
+| ARQUIVO SECRETO | Área de códigos secretos e Ovos de Páscoa. |
+| MINIJOGOS | Inclui o jogo Snake. |
+| ANIMAÇÃO DE INICIALIZAÇÃO | Inicialização personalizada com efeitos visuais. |
+| TEMA NATALINO | Interface especial com fundo branco e textos vermelhos. |
+| MÚSICA DE NATAL | Reprodução de música especial em segundo plano. |
+| EVENTO NATALINO | Novo código secreto que desbloqueia um vídeo temático de Natal. |
 
-### 🔐 Códigos secretos
+### 🎄 Atualização especial de Natal
 
-O NEXUS OS também possui códigos secretos que desbloqueiam módulos especiais e experiências escondidas.
+Esta atualização traz uma experiência temática para celebrar o Natal:
+
+- Menu personalizado com tema natalino.
+- Música especial reproduzida em segundo plano.
+- Novo código secreto com vídeo temático.
+- Contagem regressiva antes da abertura do vídeo.
+- Atualização das informações e dos módulos do sistema.
+
+---
+
+## 🔐 Códigos secretos
+
+O NEXUS OS possui códigos secretos que desbloqueiam módulos especiais, vídeos e experiências escondidas.
+
+**Códigos atualmente revelados:**
+
+- `ronaldo67`
+- `shereX_funk`
+- `real_racing`
+- `ronaldo_natal` — Código especial de Natal, com vídeo temático.
 
 Explore o programa para descobrir os Easter Eggs!
-
-(codigos vazados atuais): 
-
-- ronaldo67
-- shereX_funk
-
 
 ---
 
@@ -47,18 +62,22 @@ Explore o programa para descobrir os Easter Eggs!
 - Windows PowerShell disponível.
 - Arquivos do projeto extraídos corretamente.
 - Conexão com a internet para os módulos que abrem vídeos externos.
+- Arquivo MP3 de Natal na mesma pasta do programa para reprodução da música.
+
+---
 
 ## 📦 Como instalar e executar
 
 1. Baixe o pacote ZIP do NEXUS OS.
 2. Extraia todos os arquivos para uma pasta.
-3. Confirme que os arquivos abaixo estão juntos na mesma pasta:
-   - `NEXUS_OS_1.1.bat`
+3. Confirme que os arquivos necessários estão juntos na mesma pasta:
+   - Arquivo principal `.bat` do NEXUS OS.
    - `snake.ps1`
-4. Execute `NEXUS_OS_1.1.bat`.
+   - `NEXUS_NATAL.mp3` (para a música natalina).
+4. Execute o arquivo principal `.bat`.
 5. Aproveite o NEXUS OS!
 
-**Importante:** o arquivo `snake.ps1` é necessário para executar o jogo Snake.
+**Importante:** o arquivo `snake.ps1` é necessário para executar o jogo Snake. O arquivo `NEXUS_NATAL.mp3` é necessário para a música especial de Natal.
 
 ---
 
@@ -66,10 +85,11 @@ Explore o programa para descobrir os Easter Eggs!
 
 O NEXUS OS não é um antivírus nem uma ferramenta profissional de diagnóstico.
 
-- A verificação de antivírus é apenas uma simulação visual.
+- A verificação de segurança é apenas uma simulação visual.
 - As consultas de hardware exibem informações locais do computador.
 - Alguns módulos abrem links externos, como vídeos do YouTube.
-- O programa não solicita pagamentos reais.
+- O programa não solicita pagamentos em reais.
+- O projeto não tem como objetivo coletar informações pessoais do usuário.
 
 Recomendamos examinar os arquivos `.BAT` e `.PS1` antes de executá-los. O comportamento do programa depende dos scripts incluídos no pacote.
 
@@ -77,10 +97,10 @@ Recomendamos examinar os arquivos `.BAT` e `.PS1` antes de executá-los. O compo
 
 ## 🛠️ Tecnologias utilizadas
 
-- Windows Batch (.BAT)
-- Windows PowerShell
-- Windows Management Instrumentation (WMI/CIM)
-- Bloco de Notas do Windows
+- Arquivo em lote do Windows (.BAT).
+- Windows PowerShell.
+- Instrumentação de Gerenciamento do Windows (WMI/CIM).
+- Bloco de Notas do Windows.
 
 O projeto foi desenvolvido diretamente no Bloco de Notas, com assistência do ChatGPT durante o processo de criação.
 
@@ -93,9 +113,9 @@ O NEXUS OS é um projeto solo brasileiro.
 - **Criador e desenvolvedor:** Thalles.
 - **Assistente de desenvolvimento:** ChatGPT.
 - **País de origem:** Brasil 🇧🇷.
-- **Tipo de projeto:** independente.
+- **Tipo de projeto:** Independente.
 
-Toda a criação, organização e evolução do projeto são conduzidas individualmente por Thalles, utilizando o ChatGPT como ferramenta de apoio.
+Toda a criação, organização e evolução do projeto são lideradas individualmente por Thalles, utilizando o ChatGPT como ferramenta de apoio.
 
 ---
 
@@ -103,9 +123,20 @@ Toda a criação, organização e evolução do projeto são conduzidas individu
 
 Sugestões, ideias para futuras atualizações e relatos de bugs são bem-vindos!
 
+A participação dos usuários é importante para identificar problemas, melhorar os módulos e planejar novas funcionalidades.
+
 **Obrigado por conhecer o NEXUS OS!**
 
-*Explore. Monitor. Play. Discover.* 🚀
+*Explore. Monitore. Jogue. Descubra.* 🚀
 
+---
 
-nota do criador: se o projeto der certo e ter o minimo de testadores do meu programa (10 no minimo) , eu atualizo o .ZIP e coloco a versão 1.2 BETA, obrigado por ler
+## 📝 Nota do criador
+
+Se o projeto alcançar pelo menos **10 testadores**, pretendo atualizar o pacote `.ZIP` e disponibilizar a versão **NEXUS OS 1.3 BETA **.
+
+A participação da comunidade será importante para testar as funcionalidades, identificar possíveis erros e ajudar na evolução do projeto.
+
+**Obrigado por utilizar e apoiar o NEXUS OS!**
+
+🎄 Feliz Natal!
